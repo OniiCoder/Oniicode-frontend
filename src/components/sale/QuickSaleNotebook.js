@@ -142,7 +142,10 @@ export default function QuickSaleNotebook({ initialItems }) {
                     'radial-gradient(rgba(80, 65, 45, 0.09) 1px, transparent 0)',
                 backgroundSize: '18px 18px',
             }}>
-            <style>{`@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap');`}</style>
+            <link
+                rel="stylesheet"
+                href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap"
+            />
             {/* Notebook Page Sheet */}
             <div
                 className="relative max-w-[1080px] mx-auto rounded-l-[6px] rounded-r-[14px] overflow-hidden pt-7 pb-12 pr-4 pl-9 sm:pt-10 sm:pb-14 sm:pr-8 sm:pl-[68px]"
@@ -427,9 +430,20 @@ export default function QuickSaleNotebook({ initialItems }) {
                                                     }`}>
                                                     {item.name}
                                                 </h3>
-                                                <p className="text-xs text-[#5e6675] leading-relaxed line-clamp-2 mb-2.5 flex-grow">
-                                                    {item.desc}
-                                                </p>
+                                                <div className="mb-2.5 flex-grow">
+                                                    <p
+                                                        className="text-xs text-[#5e6675] leading-relaxed"
+                                                        style={{
+                                                            display:
+                                                                '-webkit-box',
+                                                            WebkitLineClamp: 2,
+                                                            WebkitBoxOrient:
+                                                                'vertical',
+                                                            overflow: 'hidden',
+                                                        }}>
+                                                        {item.desc}
+                                                    </p>
+                                                </div>
 
                                                 {/* Price & Action Footer */}
                                                 <div className="flex items-center justify-between gap-2 pt-2 border-t border-dashed border-[#1e2430]/15 mt-auto">

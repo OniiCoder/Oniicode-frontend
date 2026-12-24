@@ -130,8 +130,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Actual Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1Qjef5cH8r1wU_cS5RmgwLuJ0BGLrNEGs=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1Qjef5cH8r1wU_cS5RmgwLuJ0BGLrNEGs=w1200",
+        "thumbUrl": "/sale/drive/1Qjef5cH8r1wU_cS5RmgwLuJ0BGLrNEGs.jpg",
+        "fullUrl": "/sale/drive/1Qjef5cH8r1wU_cS5RmgwLuJ0BGLrNEGs.jpg",
         "driveUrl": "https://drive.google.com/file/d/1Qjef5cH8r1wU_cS5RmgwLuJ0BGLrNEGs/view?usp=sharing"
       }
     ]
@@ -165,14 +165,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1H4YAXQaY0aAPC8oFd0nE6I0nhe-II6oF=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1H4YAXQaY0aAPC8oFd0nE6I0nhe-II6oF=w1200",
+        "thumbUrl": "/sale/drive/1H4YAXQaY0aAPC8oFd0nE6I0nhe-II6oF.jpg",
+        "fullUrl": "/sale/drive/1H4YAXQaY0aAPC8oFd0nE6I0nhe-II6oF.jpg",
         "driveUrl": "https://drive.google.com/file/d/1H4YAXQaY0aAPC8oFd0nE6I0nhe-II6oF/view?usp=sharing"
       },
       {
         "label": "Photo 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH=w1200",
+        "thumbUrl": "/sale/drive/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH.jpg",
+        "fullUrl": "/sale/drive/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH.jpg",
         "driveUrl": "https://drive.google.com/file/d/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH/view?usp=sharing"
       }
     ]
@@ -192,14 +192,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1JiH7s6lS0zor5SHMN2jDA-0awh36jUtm=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1JiH7s6lS0zor5SHMN2jDA-0awh36jUtm=w1200",
+        "thumbUrl": "/sale/drive/1JiH7s6lS0zor5SHMN2jDA-0awh36jUtm.jpg",
+        "fullUrl": "/sale/drive/1JiH7s6lS0zor5SHMN2jDA-0awh36jUtm.jpg",
         "driveUrl": "https://drive.google.com/file/d/1JiH7s6lS0zor5SHMN2jDA-0awh36jUtm/view?usp=sharing"
       },
       {
         "label": "Photo 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH=w1200",
+        "thumbUrl": "/sale/drive/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH.jpg",
+        "fullUrl": "/sale/drive/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH.jpg",
         "driveUrl": "https://drive.google.com/file/d/1aBadk_1ERdClxQ9UV15roo10QFqi_2xH/view?usp=sharing"
       }
     ]
@@ -219,8 +219,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Actual Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1DOgNkd49P7AvrF9ubKjbZrBKUSXmojRw=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1DOgNkd49P7AvrF9ubKjbZrBKUSXmojRw=w1200",
+        "thumbUrl": "/sale/drive/1DOgNkd49P7AvrF9ubKjbZrBKUSXmojRw.jpg",
+        "fullUrl": "/sale/drive/1DOgNkd49P7AvrF9ubKjbZrBKUSXmojRw.jpg",
         "driveUrl": "https://drive.google.com/file/d/1DOgNkd49P7AvrF9ubKjbZrBKUSXmojRw/view?usp=sharing"
       }
     ]
@@ -240,8 +240,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Actual Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN=w1200",
+        "thumbUrl": "/sale/drive/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN.jpg",
+        "fullUrl": "/sale/drive/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN.jpg",
         "driveUrl": "https://drive.google.com/file/d/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN/view?usp=sharing"
       }
     ]
@@ -289,14 +289,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1bv9L4Sa9d34krMcCeBRa3R6v21GlNEMj=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1bv9L4Sa9d34krMcCeBRa3R6v21GlNEMj=w1200",
+        "thumbUrl": "/sale/drive/1bv9L4Sa9d34krMcCeBRa3R6v21GlNEMj.jpg",
+        "fullUrl": "/sale/drive/1bv9L4Sa9d34krMcCeBRa3R6v21GlNEMj.jpg",
         "driveUrl": "https://drive.google.com/file/d/1bv9L4Sa9d34krMcCeBRa3R6v21GlNEMj/view?usp=sharing"
       },
       {
         "label": "Photo 2 (Pair)",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN=w1200",
+        "thumbUrl": "/sale/drive/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN.jpg",
+        "fullUrl": "/sale/drive/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN.jpg",
         "driveUrl": "https://drive.google.com/file/d/19cfZLHBcYnrDVJtNwpVcCd8oPulX7gQN/view?usp=sharing"
       }
     ]
@@ -372,14 +372,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1kyozleOi21HNvjZF7SQ01GA0tqK4yZOy=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1kyozleOi21HNvjZF7SQ01GA0tqK4yZOy=w1200",
+        "thumbUrl": "/sale/drive/1kyozleOi21HNvjZF7SQ01GA0tqK4yZOy.jpg",
+        "fullUrl": "/sale/drive/1kyozleOi21HNvjZF7SQ01GA0tqK4yZOy.jpg",
         "driveUrl": "https://drive.google.com/file/d/1kyozleOi21HNvjZF7SQ01GA0tqK4yZOy/view?usp=sharing"
       },
       {
         "label": "Photo 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/18ggr3MhSAHlbtN3U7sRU75B1Jf8s_mN7=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/18ggr3MhSAHlbtN3U7sRU75B1Jf8s_mN7=w1200",
+        "thumbUrl": "/sale/drive/18ggr3MhSAHlbtN3U7sRU75B1Jf8s_mN7.jpg",
+        "fullUrl": "/sale/drive/18ggr3MhSAHlbtN3U7sRU75B1Jf8s_mN7.jpg",
         "driveUrl": "https://drive.google.com/file/d/18ggr3MhSAHlbtN3U7sRU75B1Jf8s_mN7/view?usp=sharing"
       }
     ]
@@ -413,8 +413,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Actual Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I=w1200",
+        "thumbUrl": "/sale/drive/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I.jpg",
+        "fullUrl": "/sale/drive/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I.jpg",
         "driveUrl": "https://drive.google.com/file/d/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I/view?usp=sharing"
       }
     ]
@@ -476,8 +476,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Kitchen Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/18P85nu5YjN4D3BEyIJ4hY9472-6P2EQB=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/18P85nu5YjN4D3BEyIJ4hY9472-6P2EQB=w1200",
+        "thumbUrl": "/sale/drive/18P85nu5YjN4D3BEyIJ4hY9472-6P2EQB.jpg",
+        "fullUrl": "/sale/drive/18P85nu5YjN4D3BEyIJ4hY9472-6P2EQB.jpg",
         "driveUrl": "https://drive.google.com/file/d/18P85nu5YjN4D3BEyIJ4hY9472-6P2EQB/view?usp=sharing"
       }
     ]
@@ -497,14 +497,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1WwesVrc2u6CZaiYJa3hSP8LbZJkz0Ahi=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1WwesVrc2u6CZaiYJa3hSP8LbZJkz0Ahi=w1200",
+        "thumbUrl": "/sale/drive/1WwesVrc2u6CZaiYJa3hSP8LbZJkz0Ahi.jpg",
+        "fullUrl": "/sale/drive/1WwesVrc2u6CZaiYJa3hSP8LbZJkz0Ahi.jpg",
         "driveUrl": "https://drive.google.com/file/d/1WwesVrc2u6CZaiYJa3hSP8LbZJkz0Ahi/view?usp=sharing"
       },
       {
         "label": "Photo 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1sUKBXJoKymT6jA8wpvnjcukHxjYdGgTt=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1sUKBXJoKymT6jA8wpvnjcukHxjYdGgTt=w1200",
+        "thumbUrl": "/sale/drive/1sUKBXJoKymT6jA8wpvnjcukHxjYdGgTt.jpg",
+        "fullUrl": "/sale/drive/1sUKBXJoKymT6jA8wpvnjcukHxjYdGgTt.jpg",
         "driveUrl": "https://drive.google.com/file/d/1sUKBXJoKymT6jA8wpvnjcukHxjYdGgTt/view?usp=sharing"
       }
     ]
@@ -552,14 +552,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1vSSn0iOoWnsXB08e0AH7WpZCWKlzDM4A=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1vSSn0iOoWnsXB08e0AH7WpZCWKlzDM4A=w1200",
+        "thumbUrl": "/sale/drive/1vSSn0iOoWnsXB08e0AH7WpZCWKlzDM4A.jpg",
+        "fullUrl": "/sale/drive/1vSSn0iOoWnsXB08e0AH7WpZCWKlzDM4A.jpg",
         "driveUrl": "https://drive.google.com/file/d/1vSSn0iOoWnsXB08e0AH7WpZCWKlzDM4A/view?usp=sharing"
       },
       {
         "label": "Photo 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I=w1200",
+        "thumbUrl": "/sale/drive/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I.jpg",
+        "fullUrl": "/sale/drive/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I.jpg",
         "driveUrl": "https://drive.google.com/file/d/1YW5ieAiHY4LjAErZ6Y-DQLlE4xu0bx1I/view?usp=sharing"
       }
     ]
@@ -649,8 +649,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Actual Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1k-BAIQNlmP7J0LGRIfKWs853exoYEF9s=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1k-BAIQNlmP7J0LGRIfKWs853exoYEF9s=w1200",
+        "thumbUrl": "/sale/drive/1k-BAIQNlmP7J0LGRIfKWs853exoYEF9s.jpg",
+        "fullUrl": "/sale/drive/1k-BAIQNlmP7J0LGRIfKWs853exoYEF9s.jpg",
         "driveUrl": "https://drive.google.com/file/d/1k-BAIQNlmP7J0LGRIfKWs853exoYEF9s/view?usp=sharing"
       }
     ]
@@ -684,44 +684,44 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Top",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1S-q5BiXM8N0VTZVtgw5-qZmTJGchdxl8=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1S-q5BiXM8N0VTZVtgw5-qZmTJGchdxl8=w1200",
+        "thumbUrl": "/sale/drive/1S-q5BiXM8N0VTZVtgw5-qZmTJGchdxl8.jpg",
+        "fullUrl": "/sale/drive/1S-q5BiXM8N0VTZVtgw5-qZmTJGchdxl8.jpg",
         "driveUrl": "https://drive.google.com/file/d/1S-q5BiXM8N0VTZVtgw5-qZmTJGchdxl8/view?usp=sharing"
       },
       {
         "label": "Ports",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1FUr56Bi722yJUl797XYcbYJZE0Y3sKWh=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1FUr56Bi722yJUl797XYcbYJZE0Y3sKWh=w1200",
+        "thumbUrl": "/sale/drive/1FUr56Bi722yJUl797XYcbYJZE0Y3sKWh.jpg",
+        "fullUrl": "/sale/drive/1FUr56Bi722yJUl797XYcbYJZE0Y3sKWh.jpg",
         "driveUrl": "https://drive.google.com/file/d/1FUr56Bi722yJUl797XYcbYJZE0Y3sKWh/view?usp=sharing"
       },
       {
         "label": "Box 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1sGOpdMSaQ-buWDggVYQLR613DQwrYrf2=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1sGOpdMSaQ-buWDggVYQLR613DQwrYrf2=w1200",
+        "thumbUrl": "/sale/drive/1sGOpdMSaQ-buWDggVYQLR613DQwrYrf2.jpg",
+        "fullUrl": "/sale/drive/1sGOpdMSaQ-buWDggVYQLR613DQwrYrf2.jpg",
         "driveUrl": "https://drive.google.com/file/d/1sGOpdMSaQ-buWDggVYQLR613DQwrYrf2/view?usp=sharing"
       },
       {
         "label": "Box 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1qWU_a9dWwjNDH5mnlK1IHC-wFonAmKF8=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1qWU_a9dWwjNDH5mnlK1IHC-wFonAmKF8=w1200",
+        "thumbUrl": "/sale/drive/1qWU_a9dWwjNDH5mnlK1IHC-wFonAmKF8.jpg",
+        "fullUrl": "/sale/drive/1qWU_a9dWwjNDH5mnlK1IHC-wFonAmKF8.jpg",
         "driveUrl": "https://drive.google.com/file/d/1qWU_a9dWwjNDH5mnlK1IHC-wFonAmKF8/view?usp=sharing"
       },
       {
         "label": "Box 3",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1T8nR05ae-QBlgIH-axXeugNMSqj0J4DC=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1T8nR05ae-QBlgIH-axXeugNMSqj0J4DC=w1200",
+        "thumbUrl": "/sale/drive/1T8nR05ae-QBlgIH-axXeugNMSqj0J4DC.jpg",
+        "fullUrl": "/sale/drive/1T8nR05ae-QBlgIH-axXeugNMSqj0J4DC.jpg",
         "driveUrl": "https://drive.google.com/file/d/1T8nR05ae-QBlgIH-axXeugNMSqj0J4DC/view?usp=sharing"
       },
       {
         "label": "Rear 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/15HNOqFD2P_SCMsINXR129EKj3jgqPoRv=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/15HNOqFD2P_SCMsINXR129EKj3jgqPoRv=w1200",
+        "thumbUrl": "/sale/drive/15HNOqFD2P_SCMsINXR129EKj3jgqPoRv.jpg",
+        "fullUrl": "/sale/drive/15HNOqFD2P_SCMsINXR129EKj3jgqPoRv.jpg",
         "driveUrl": "https://drive.google.com/file/d/15HNOqFD2P_SCMsINXR129EKj3jgqPoRv/view?usp=sharing"
       },
       {
         "label": "Side",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/11CBpA8ROj6Vnr2okt4mO-KzyvhRcOTg7=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/11CBpA8ROj6Vnr2okt4mO-KzyvhRcOTg7=w1200",
+        "thumbUrl": "/sale/drive/11CBpA8ROj6Vnr2okt4mO-KzyvhRcOTg7.jpg",
+        "fullUrl": "/sale/drive/11CBpA8ROj6Vnr2okt4mO-KzyvhRcOTg7.jpg",
         "driveUrl": "https://drive.google.com/file/d/11CBpA8ROj6Vnr2okt4mO-KzyvhRcOTg7/view?usp=sharing"
       }
     ]
@@ -839,8 +839,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Actual Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/14cD66oosJGODA_2xs4BoYQri4C8nMkma=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/14cD66oosJGODA_2xs4BoYQri4C8nMkma=w1200",
+        "thumbUrl": "/sale/drive/14cD66oosJGODA_2xs4BoYQri4C8nMkma.jpg",
+        "fullUrl": "/sale/drive/14cD66oosJGODA_2xs4BoYQri4C8nMkma.jpg",
         "driveUrl": "https://drive.google.com/file/d/14cD66oosJGODA_2xs4BoYQri4C8nMkma/view?usp=sharing"
       }
     ]
@@ -902,14 +902,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1ah4a8WrEYs1xK0jcCnL6W1fOdT7m0Yac=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1ah4a8WrEYs1xK0jcCnL6W1fOdT7m0Yac=w1200",
+        "thumbUrl": "/sale/drive/1ah4a8WrEYs1xK0jcCnL6W1fOdT7m0Yac.jpg",
+        "fullUrl": "/sale/drive/1ah4a8WrEYs1xK0jcCnL6W1fOdT7m0Yac.jpg",
         "driveUrl": "https://drive.google.com/file/d/1ah4a8WrEYs1xK0jcCnL6W1fOdT7m0Yac/view?usp=sharing"
       },
       {
         "label": "Photo 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR=w1200",
+        "thumbUrl": "/sale/drive/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR.jpg",
+        "fullUrl": "/sale/drive/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR.jpg",
         "driveUrl": "https://drive.google.com/file/d/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR/view?usp=sharing"
       }
     ]
@@ -929,8 +929,8 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Actual Photo",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1wD-yxQUTSrbUdQ81FcCE4hnmuCK5NRjN=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1wD-yxQUTSrbUdQ81FcCE4hnmuCK5NRjN=w1200",
+        "thumbUrl": "/sale/drive/1wD-yxQUTSrbUdQ81FcCE4hnmuCK5NRjN.jpg",
+        "fullUrl": "/sale/drive/1wD-yxQUTSrbUdQ81FcCE4hnmuCK5NRjN.jpg",
         "driveUrl": "https://drive.google.com/file/d/1wD-yxQUTSrbUdQ81FcCE4hnmuCK5NRjN/view?usp=sharing"
       }
     ]
@@ -950,32 +950,32 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Wall 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1PFjl9rJLIxRfVOHDkvn8s9UjY6JHSWjA=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1PFjl9rJLIxRfVOHDkvn8s9UjY6JHSWjA=w1200",
+        "thumbUrl": "/sale/drive/1PFjl9rJLIxRfVOHDkvn8s9UjY6JHSWjA.jpg",
+        "fullUrl": "/sale/drive/1PFjl9rJLIxRfVOHDkvn8s9UjY6JHSWjA.jpg",
         "driveUrl": "https://drive.google.com/file/d/1PFjl9rJLIxRfVOHDkvn8s9UjY6JHSWjA/view?usp=sharing"
       },
       {
         "label": "Wall 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1X8boSX7CuWIASYgB-6kckXe4Z6Boqarn=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1X8boSX7CuWIASYgB-6kckXe4Z6Boqarn=w1200",
+        "thumbUrl": "/sale/drive/1X8boSX7CuWIASYgB-6kckXe4Z6Boqarn.jpg",
+        "fullUrl": "/sale/drive/1X8boSX7CuWIASYgB-6kckXe4Z6Boqarn.jpg",
         "driveUrl": "https://drive.google.com/file/d/1X8boSX7CuWIASYgB-6kckXe4Z6Boqarn/view?usp=sharing"
       },
       {
         "label": "Wall 3",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1-evEUka6NxjWMgFO0dS42TnqefK_1-sc=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1-evEUka6NxjWMgFO0dS42TnqefK_1-sc=w1200",
+        "thumbUrl": "/sale/drive/1-evEUka6NxjWMgFO0dS42TnqefK_1-sc.jpg",
+        "fullUrl": "/sale/drive/1-evEUka6NxjWMgFO0dS42TnqefK_1-sc.jpg",
         "driveUrl": "https://drive.google.com/file/d/1-evEUka6NxjWMgFO0dS42TnqefK_1-sc/view?usp=sharing"
       },
       {
         "label": "Wall 4",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1dWct2LEwOiM5vooAD9_eKaMpRsrB2uJq=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1dWct2LEwOiM5vooAD9_eKaMpRsrB2uJq=w1200",
+        "thumbUrl": "/sale/drive/1dWct2LEwOiM5vooAD9_eKaMpRsrB2uJq.jpg",
+        "fullUrl": "/sale/drive/1dWct2LEwOiM5vooAD9_eKaMpRsrB2uJq.jpg",
         "driveUrl": "https://drive.google.com/file/d/1dWct2LEwOiM5vooAD9_eKaMpRsrB2uJq/view?usp=sharing"
       },
       {
         "label": "Wall 5",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1GWMYjHDYM2QEmzb1GgMERLfgU_aqpVMr=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1GWMYjHDYM2QEmzb1GgMERLfgU_aqpVMr=w1200",
+        "thumbUrl": "/sale/drive/1GWMYjHDYM2QEmzb1GgMERLfgU_aqpVMr.jpg",
+        "fullUrl": "/sale/drive/1GWMYjHDYM2QEmzb1GgMERLfgU_aqpVMr.jpg",
         "driveUrl": "https://drive.google.com/file/d/1GWMYjHDYM2QEmzb1GgMERLfgU_aqpVMr/view?usp=sharing"
       }
     ]
@@ -1009,14 +1009,14 @@ export const INITIAL_SALE_ITEMS = [
     "drivePhotos": [
       {
         "label": "📸 Photo 1",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1ChbGGvikkyjpqtafitkAFPivLV_xKrm_=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1ChbGGvikkyjpqtafitkAFPivLV_xKrm_=w1200",
+        "thumbUrl": "/sale/drive/1ChbGGvikkyjpqtafitkAFPivLV_xKrm_.jpg",
+        "fullUrl": "/sale/drive/1ChbGGvikkyjpqtafitkAFPivLV_xKrm_.jpg",
         "driveUrl": "https://drive.google.com/file/d/1ChbGGvikkyjpqtafitkAFPivLV_xKrm_/view?usp=sharing"
       },
       {
         "label": "Photo 2",
-        "thumbUrl": "https://lh3.googleusercontent.com/d/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR=w600",
-        "fullUrl": "https://lh3.googleusercontent.com/d/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR=w1200",
+        "thumbUrl": "/sale/drive/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR.jpg",
+        "fullUrl": "/sale/drive/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR.jpg",
         "driveUrl": "https://drive.google.com/file/d/1lHGdav5e2zjLzSqxAC7m77LB3lp23qbR/view?usp=sharing"
       }
     ]
