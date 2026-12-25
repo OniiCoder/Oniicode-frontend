@@ -98,7 +98,7 @@ export default function MinimalPortfolio() {
           {/* Section 1: Intro */}
           <section className={`space-y-6 text-[15px] sm:text-[16px] leading-[1.8] font-normal ${theme === 'dark' ? 'text-neutral-200' : 'text-neutral-800'}`}>
             <p>
-              I’ve worked across software engineering, cloud/devops, and ai tools, with 7+ years of experience shipping production applications. <span className="italic text-neutral-900">Open to remote, contract and full-time opportunities.</span>
+              I’ve worked across software engineering, cloud/devops, and ai tools, with 7+ years of experience shipping production applications. <span className={`italic ${theme === 'dark' ? 'text-white' : 'text-neutral-900'}`}>Open to remote, contract and full-time opportunities.</span>
             </p>
 
             <p> Projects: {' '}
