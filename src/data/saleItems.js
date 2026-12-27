@@ -68,7 +68,7 @@ export const INITIAL_SALE_ITEMS = [
     "condition": "Excellent",
     "qty": 1,
     "unitPrice": 6500,
-    "status": "Available",
+    "status": "Reserved",
     "thumb": "/sale/thumbs/HM-05.jpg",
     "hasRealPhoto": false,
     "drivePhotos": []
